@@ -1,7 +1,7 @@
 {
   "$schema": "node_modules/wrangler/config-schema.json",
   "name": "metacubexd",
-  "compatibility_date": "2026-07-05",
+  "compatibility_date": "2026-07-11",
   "observability": {
     "enabled": true
   },
